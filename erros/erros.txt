@@ -1,0 +1,5 @@
+erro na linha 2: id não se declara com a letra maiuscula
+erro na linha 13.16: os console.log esta diferente um do outro
+erro nas aspas das linha 2.8.13.16
+erro na linha 7: a condição estar investida. o correto é if (!resposta.ok)
+erro na lilha 11: falta  colocar  awit e os parênteses em resposta.json()
